@@ -36,3 +36,19 @@
     transform: rotate(360deg);
   }
 }
+.amenity-card{
+  transition:0.4s;
+}
+
+.amenity-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 35px rgba(0,0,0,0.2);
+}
+
+.amenity-card img{
+  transition:0.4s;
+}
+
+.amenity-card:hover img{
+  transform:scale(1.2);
+}
