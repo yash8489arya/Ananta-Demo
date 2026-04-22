@@ -14,7 +14,7 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: #163a81;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -42,7 +42,7 @@
 
 .amenity-card:hover{
   transform:translateY(-10px);
-  box-shadow:0 20px 35px rgba(0,0,0,0.2);
+  box-shadow:0 20px 35px rgba(12, 224, 224, 0.959);
 }
 
 .amenity-card img{
@@ -51,4 +51,16 @@
 
 .amenity-card:hover img{
   transform:scale(1.2);
+}
+
+
+.custom-btn {
+  background-color: lightseagreen;
+  color: white;
+  transition: 0.3s;
+}
+
+.custom-btn:hover {
+  background-color: rgb(11, 85, 82) !important;
+  color: white !important;
 }
