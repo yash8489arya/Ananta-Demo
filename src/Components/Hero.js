@@ -2,7 +2,7 @@ import React from "react";
 
 import terraceImg from "../Images/terace.jpg.png"; 
 
-const Home = () => {
+const Hero = () => {
   return (
     <div
       id="home"
@@ -48,4 +48,4 @@ const Home = () => {
   );
 };
 
-export default Home;
+export default Hero;

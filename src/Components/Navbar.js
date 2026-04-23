@@ -1,9 +1,18 @@
+
+
 import React from "react";
+import { Link, useLocation } from "react-router-dom";
 
 const Navbar = () => {
+  const location = useLocation();
+
+  const isActive = (path) => {
+    return location.pathname === path || (path === "/home" && location.pathname === "/");
+  };
+
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-light px-5">
-      <a className="navbar-brand fw-bold d-flex align-items-center" style={{ letterSpacing: "2px" }}>
+      <Link className="navbar-brand fw-bold d-flex align-items-center" style={{ letterSpacing: "2px" }} to="/">
         <img 
           src="https://cdn-icons-png.flaticon.com/512/235/235889.png"
           alt="hotel logo"
@@ -11,46 +20,41 @@ const Navbar = () => {
         />
         <div>
           <div className="text-muted">HOTEL ANANTA INN</div>
-
         </div>
-      </a>
-      <div className="collapse navbar-collapse justify-content-center">
+      </Link>
+      <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span className="navbar-toggler-icon"></span>
+      </button>
+      <div className="collapse navbar-collapse justify-content-center" id="navbarNav">
 
         <ul className="navbar-nav">
-  <li className="nav-item px-2">
-    <a className="nav-link text-muted" href="#home">HOME</a>
-  </li>
-  <li className="nav-item px-2">
-    <a className="nav-link text-muted" href="#about">ABOUT</a>
-  </li>
-  <li className="nav-item px-2">
-    <a className="nav-link text-muted" href="#rooms">ROOMS</a>
-  </li>
-  <li className="nav-item px-2">
-    <a className="nav-link text-muted" href="#amenities">AMENITIES</a>
-  </li>
-  <li className="nav-item px-2">
-    <a 
-      className="nav-link text-muted"
-      href="#contact"
-      data-bs-toggle="modal"
-      data-bs-target="#contactModal"
-    >
-      CONTACT
-    </a>
-  </li>
-</ul>
+          <li className="nav-item px-2">
+            <Link className={`nav-link ${isActive("/home") || isActive("/") ? "active-link" : "text-muted"}`} to="/">HOME</Link>
+          </li>
+          <li className="nav-item px-2">
+            <Link className={`nav-link ${isActive("/about") ? "active-link" : "text-muted"}`} to="/about">ABOUT</Link>
+          </li>
+          <li className="nav-item px-2">
+            <Link className={`nav-link ${isActive("/rooms") ? "active-link" : "text-muted"}`} to="/rooms">ROOMS</Link>
+          </li>
+          <li className="nav-item px-2">
+            <Link className={`nav-link ${isActive("/gallery") ? "active-link" : "text-muted"}`} to="/gallery">GALLERY</Link>
+          </li>
+          <li className="nav-item px-2">
+            <Link 
+              className="nav-link text-muted"
+              to="#contact"
+              data-bs-toggle="modal"
+              data-bs-target="#contactModal"
+            >
+              CONTACT
+            </Link>
+          </li>
+        </ul>
       </div>
-      <a
-     
-        target="_blank"
-        rel="noopener noreferrer"
-        className="btn px-4 custom-btn" 
-     
-        
-      >
+      <Link to="/rooms" className="btn px-4 custom-btn">
         Book Now
-      </a>
+      </Link>
     </nav>
   );
 };
