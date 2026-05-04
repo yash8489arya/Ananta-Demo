@@ -5,6 +5,7 @@ import Navbar from "../Components/Navbar";
 import Hero from '../Components/Hero';
 import About from "../Components/About";
 import Rooms from "../Components/Rooms";
+import Places from "../Components/Places";
 import Amenities from "../Components/Amenities";
 import Footer from "../Components/Footer";
 
@@ -19,7 +20,9 @@ const Home = () => {
       <Hero/>
       <About />
       <Rooms />
+      <Places />
       <Amenities />
+      
       <Footer />
       
     </div>

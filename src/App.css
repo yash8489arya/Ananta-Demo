@@ -53,6 +53,10 @@
   transform:scale(1.2);
 }
 
+#ContactInfo{
+  background-color: lightseagreen;
+  color: white;
+}
 
 .custom-btn {
   background-color: lightseagreen;
@@ -68,4 +72,92 @@
 .active-link {
   color: LightSeaGreen !important;
   font-weight: bold !important;
+}
+
+/* Navbar banner and premium contact styling */
+.navbar-banner {
+  position: relative;
+  min-height: 260px;
+}
+
+.navbar-banner-img {
+  min-height: 260px;
+  object-fit: cover;
+  opacity: 0.94;
+}
+
+.navbar-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.68));
+}
+
+.navbar-banner-overlay h1,
+.navbar-banner-overlay p {
+  z-index: 1;
+}
+
+.letter-spacing-2 {
+  letter-spacing: 2px;
+}
+
+.contact-hero {
+  position: relative;
+  min-height: 320px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.contact-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.72));
+}
+
+.contact-main {
+  background: #f6f2eb;
+}
+
+.map-card {
+  min-height: 520px;
+}
+
+.contact-card {
+  background: #ffffff;
+}
+
+.contact-card .info-icon {
+  width: 50px;
+  height: 50px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 991px) {
+  .navbar-banner {
+    min-height: 220px;
+  }
+
+  .navbar-banner-overlay h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .navbar {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .navbar-nav .nav-item {
+    margin-bottom: 0.4rem;
+  }
+
+  .contact-hero {
+    min-height: 220px;
+  }
 }
