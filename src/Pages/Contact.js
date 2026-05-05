@@ -63,7 +63,8 @@ const Contact = () => {
               </div>
               <div>
                 <p className="mb-0 fw-bold">Phone</p>
-                <p className="mb-0 text-muted">8130810918</p>
+                <p className="mb-0 text-muted">+91 81308 10918</p>
+                <p className="mb-0 text-muted">+91 90018 91900</p>
               </div>
             </div>
 

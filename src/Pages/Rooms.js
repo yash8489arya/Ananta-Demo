@@ -167,10 +167,14 @@ const Rooms = () => {
                   <div className="p-4 text-center bg-white">
                     <h4 className="fw-bold mb-2" style={{ fontFamily: "serif", letterSpacing: "1px" }}>{room.name}</h4>
                     <p className="text-muted small mb-4" style={{ letterSpacing: "1px" }}>{room.features}</p>
-                    
-                    <button className="btn-book-now text-uppercase">
-                        Book Now
-                    </button>
+                    <a 
+                      href={`https://wa.me/918130810918?text=${encodeURIComponent(`Dear Reservations Team,\n\nI am interested in booking the *${room.name}* (${room.features}).\n\n*Price:* ₹${room.price}/night\n\nPlease let me know the availability and the next steps to confirm my booking.\n\nThank you!`)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-book-now text-uppercase text-decoration-none d-inline-block"
+                    >
+                      Book Now
+                    </a>
                   </div>
                 </div>
               </div>
