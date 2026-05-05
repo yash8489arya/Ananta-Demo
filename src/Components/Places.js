@@ -214,7 +214,7 @@ const Places = () => {
   <h2>Nearby <span>Attractions</span></h2>
   
   <div className="gold-divider">
-    <i className="ri-shining-2-fill"></i> {/* Remix Icon star use karein */}
+    <i className="ri-shining-2-fill"></i>
   </div>
   
   <p className="description">

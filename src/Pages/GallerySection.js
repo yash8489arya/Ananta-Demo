@@ -15,8 +15,7 @@ const GallerySection = () => {
 
     <section className="py-2" style={{ backgroundColor: "#fff" }}>
       <div className="container py-5">
-        
-        {/* Section Title */}
+     
         <div className="text-center mb-3">
           <h6 className="text-uppercase mb-2" style={{ color: "#c5a059", letterSpacing: "4px", fontSize: "12px" }}>
             Visual Journey
@@ -27,10 +26,10 @@ const GallerySection = () => {
           <div style={{ width: "50px", height: "2px", backgroundColor: "#c5a059", margin: "15px auto" }}></div>
         </div>
 
-        {/* New Artistic Grid Structure */}
+        
         <div className="row g-3">
           
-          {/* Column 1 */}
+    
           <div className="col-md-4">
             <div className="gallery-item mb-3 overflow-hidden shadow-sm" style={{ height: "350px" }}>
               <img src={outside} className="w-100 h-100 object-fit-cover" alt="Outside View" />
@@ -42,7 +41,7 @@ const GallerySection = () => {
             </div>
           </div>
 
-          {/* Column 2 (Center - Badi Image) */}
+          
           <div className="col-md-4">
             <div className="gallery-item mb-3 overflow-hidden shadow-sm" style={{ height: "250px" }}>
               <img src={restro} className="w-100 h-100 object-fit-cover" alt="Restaurant" />
@@ -54,7 +53,6 @@ const GallerySection = () => {
             </div>
           </div>
 
-          {/* Column 3 */}
           <div className="col-md-4">
             <div className="gallery-item mb-3 overflow-hidden shadow-sm" style={{ height: "350px" }}>
               <img src={banquet} className="w-100 h-100 object-fit-cover" alt="Banquet" />
@@ -69,7 +67,7 @@ const GallerySection = () => {
         </div>
       </div>
 
-      {/* Modern Royal Effects */}
+     
       <style>{`
         .gallery-item {
           position: relative;

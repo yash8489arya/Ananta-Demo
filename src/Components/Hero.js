@@ -10,7 +10,7 @@ const Hero = () => {
     
         backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${terraceImg})`,
         
-        height: "100vh", // "500px" ki jagah poorii screen use karein premium feel ke liye
+        height: "100vh", 
         backgroundSize: "cover",
         backgroundPosition: "center",
         display: "flex",
@@ -20,14 +20,14 @@ const Hero = () => {
         textAlign: "center"
       }}
     >
-      <div style={{ padding: "20px" }}> {/* Text ke liye thoda space */}
+      <div style={{ padding: "20px" }}> 
         <h1 
           style={{ 
-            fontSize: "60px", // Size thoda badhaya hai
-            letterSpacing: "10px", // Spacing zyada premium lagti hai
+            fontSize: "60px", 
+            letterSpacing: "10px", 
             textTransform: "uppercase",
             fontWeight: "bold",
-            margin: "0 0 10px 0" // Text ke beech mein gap
+            margin: "0 0 10px 0" 
           }}
         >
           Welcome to Ananta Inn 
@@ -37,8 +37,8 @@ const Hero = () => {
             fontSize: "22px", 
             letterSpacing: "3px",
             textTransform: "uppercase",
-            fontWeight: "300", // Thoda patla font description ke liye
-            opacity: "0.9" // Pure white se thoda kam dim takki h1 par focus rahe
+            fontWeight: "300", 
+            opacity: "0.9" 
           }}
         >
           Luxury hotel experience

@@ -22,7 +22,7 @@ function App() {
         <Route path="/gallery" element={<GallerySection />} />
         <Route path = "/contact" element={<Contact />} />
       </Routes>
-      {/* <Contact/> */}
+    
       
       <style>{`
         html{

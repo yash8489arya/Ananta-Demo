@@ -7,18 +7,18 @@ import Amenities from "../Components/Amenities";
 const About = () => {
   return (
     <>
-      {/* 1. Navbar sabse upar */}
+
       <Navbar />
 
-      {/* 2. Royal About Section */}
+    
       <section className="py-5" style={{ backgroundColor: "#fff", color: "#1a1a1a" }}>
         <div className="container py-5">
           <div className="row align-items-center">
             
-            {/* Left Side: Elegant Image Frame */}
+            
             <div className="col-lg-6 mb-5 mb-lg-0">
               <div className="position-relative p-3">
-                {/* Decorative Border */}
+            
                 <div 
                   style={{
                     position: "absolute",
@@ -28,7 +28,7 @@ const About = () => {
                     height: "90%",
                     border: "2px solid #c5a059",
                     zIndex: "1",
-                    transform: "translate(-20px, -20px)" // fixed translate syntax
+                    transform: "translate(-20px, -20px)" 
                   }}
                 ></div>
                 
@@ -45,7 +45,7 @@ const About = () => {
               </div>
             </div>
 
-            {/* Right Side: Premium Typography */}
+          
             <div className="col-lg-6 ps-lg-5">
               <div className="header-box mb-4">
                 <span className="text-uppercase mb-2 d-block" style={{ color: "#c5a059", letterSpacing: "5px", fontSize: "13px", fontWeight: "600" }}>
@@ -66,7 +66,7 @@ const About = () => {
                 "At Hotel Ananta Inn, we believe that hospitality is not just about a comfortable bed, but about creating an atmosphere where every guest feels at home. Our philosophy is rooted in the ancient Indian tradition of 'Atithi Devo Bhava', where the guest is treated as God. Since our inception in 2015, we have strived to maintain a perfect balance between professional service and personal warmth."
                 </p>
 
-              {/* Premium Features List */}
+            
               <div className="d-flex gap-5">
                 <div className="feature">
                   <h5 className="mb-1 fw-bold" style={{ color: "#c5a059" }}>Royal Suites</h5>
@@ -83,10 +83,10 @@ const About = () => {
         </div>
       </section>
 
-      {/* 3. Amenities Section */}
+    
       <Amenities />
 
-      {/* 4. Footer Section */}
+      
       <Footer />
     </>
   );
