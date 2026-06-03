@@ -3,7 +3,7 @@ import 'remixicon/fonts/remixicon.css';
 
 const Footer = () => {
   return (
-    <footer className="py-5" style={{ background: "LightSeaGreen", color: "white" }}>
+    <footer className="py-5" style={{ background: "Teal", color: "white" }}>
       <div className="container">
         <div className="row align-items-center">
           
@@ -29,13 +29,13 @@ const Footer = () => {
           
           <div className="col-md-4 text-center text-md-end mt-4 mt-md-0">
             <div style={{ display: "flex", justifyContent: "center", gap: "20px", justifyContent: "md-end" }}>
-              <a href="https://facebook.com" target="_blank" rel="noreferrer" style={{ textDecoration: "none" }}>
+              <a href="https://facebook.com" target="_blank" aria-label="Facebook" rel="noreferrer" style={{ textDecoration: "none" }}>
                 <i className="ri-facebook-fill" style={iconStyle}></i>
               </a>
-              <a href="https://instagram.com" target="_blank" rel="noreferrer" style={{ textDecoration: "none" }}>
+              <a href="https://instagram.com" target="_blank" aria-label="Instagram" rel="noreferrer" style={{ textDecoration: "none" }}>
                 <i className="ri-instagram-line" style={iconStyle}></i>
               </a>
-              <a href="https://wa.me/918130810918" target="_blank" rel="noreferrer" style={{ textDecoration: "none" }}>
+              <a href="https://wa.me/918130810918" target="_blank" aria-label="WhatsApp" rel="noreferrer" style={{ textDecoration: "none" }}>
                 <i className="ri-whatsapp-line" style={iconStyle}></i>
               </a>
             </div>
@@ -44,7 +44,7 @@ const Footer = () => {
         </div>
 
       
-        <div className="mt-5 pt-4" style={{ borderTop: "1px solid rgba(255,255,255,0.2)", display: "flex", justifyContent: "space-between", fontSize: "11px", color: "rgba(255,255,255,0.7)", letterSpacing: "1px" }}>
+        <div className="mt-5 pt-4" style={{ borderTop: "1px solid white", display: "flex", justifyContent: "space-between", fontSize: "11px", color: "white", letterSpacing: "1px" }}>
           <span>© 2026 ANANTA INN</span>
           <span style={{ textTransform: "uppercase" }}>Handcrafted Experience</span>
         </div>

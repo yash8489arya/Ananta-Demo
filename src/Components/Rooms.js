@@ -71,6 +71,7 @@ const Rooms = () => {
                     src={room.img} 
                     className="card-img-top" 
                     alt={room.title}
+                    loading="lazy"
                     style={{ 
                         height: "100%", 
                         width: "100%", 

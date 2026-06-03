@@ -1,4 +1,6 @@
+import { Link } from 'react-router-dom';
 import React, { useState } from 'react';
+import { Helmet } from 'react-helmet-async';
 import Navbar from '../Components/Navbar';
 import Footer from '../Components/Footer';
 
@@ -12,13 +14,13 @@ import rooms5 from "../Images/non-deluxroom2.jpg.png"
 import rooms6 from "../Images/non-deluxroom3.jpg.png"
 import Tripplebed1 from "../Images/tripplebed.jpg.png"
 
-const roomsData = [
+export const roomsData = [
   {
     id: 1,
     type: "double-bed",
     name: "Royal Heritage Double",
     price: 1500,
-    image: rooms, 
+    image: rooms,
     features: "King Size Bed • City View • Premium Decor"
   },
   {
@@ -26,7 +28,7 @@ const roomsData = [
     type: "double-bed",
     name: "Royal Heritage Double",
     price: 1500,
-    image: rooms1, 
+    image: rooms1,
     features: "King Size Bed • City View • Premium Decor"
   },
   {
@@ -34,7 +36,7 @@ const roomsData = [
     type: "double-bed",
     name: "Royal Heritage Double",
     price: 1500,
-    image: rooms2, 
+    image: rooms2,
     features: "King Size Bed • City View • Premium Decor"
   },
   {
@@ -42,7 +44,7 @@ const roomsData = [
     type: "double-bed",
     name: "Royal Heritage Double",
     price: 1500,
-    image: rooms3, 
+    image: rooms3,
     features: "King Size Bed • City View • Premium Decor"
   },
   {
@@ -50,7 +52,7 @@ const roomsData = [
     type: "double-bed",
     name: "Royal Heritage Double",
     price: 1500,
-    image: rooms4, 
+    image: rooms4,
     features: "King Size Bed • City View • Premium Decor"
   },
   {
@@ -90,102 +92,122 @@ const filterButtons = [
 const Rooms = () => {
   const [selectedFilter, setSelectedFilter] = useState("all");
 
-  const filteredRooms = selectedFilter === "all" 
-    ? roomsData 
+  const filteredRooms = selectedFilter === "all"
+    ? roomsData
     : roomsData.filter(room => room.type === selectedFilter);
 
   return (
-    <div style={{ backgroundColor: "#fff" }}>
-      <Navbar />
+    <><Helmet>
+      <title>Our Luxury Rooms | Anantha Inn</title>
+      <meta name="description" content="Explore our deluxe and luxury rooms. Enjoy a comfortable stay with modern amenities." />
+        
+      {/* Open Graph Tags */}
+      <meta property="og:title" content="Our Luxury Rooms | Anantha Inn" />
+      <meta property="og:description" content="Explore our deluxe and luxury rooms. Enjoy a comfortable stay with modern amenities." />
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://www.ananthainn.com/rooms" />
+      <meta property="og:image" content="https://www.ananthainn.com/logo192.png" />
+    </Helmet>
+      <div style={{ backgroundColor: "#fff" }}>
+        <Navbar />
 
-      <section className="py-5 mt-4">
-        <div className="container">
-          
-          <div className="text-center mb-5">
-            <h6 className="text-uppercase mb-2" style={{ color: "#c5a059", letterSpacing: "4px", fontSize: "13px" }}>
-              Our Accommodation
-            </h6>
-            <h2 className="display-4 fw-bold" style={{ fontFamily: "'Playfair Display', serif", color: "#1a1a1a" }}>
-              Luxury <span style={{ color: "#c5a059", fontStyle: "italic" }}>Living</span>
-            </h2>
-            <div style={{ width: "60px", height: "2px", backgroundColor: "#c5a059", margin: "20px auto" }}></div>
-          </div>
-          
-          <div className="d-flex flex-wrap gap-3 justify-content-center mb-5">
-            {filterButtons.map((btn, index) => (
-              <button 
-                key={index}
-                onClick={() => setSelectedFilter(btn.value)}
-                className="btn"
-                style={{ 
-                  fontSize: '12px', 
-                  letterSpacing: '2px', 
-                  textTransform: 'uppercase', 
-                  borderRadius: "0",
-                  padding: "10px 25px",
-                  borderBottom: selectedFilter === btn.value ? "2px solid #c5a059" : "2px solid transparent",
-                  color: selectedFilter === btn.value ? "#c5a059" : "#888",
-                  backgroundColor: "transparent",
-                  fontWeight: "600",
-                  transition: "0.3s"
-                }}
-              >
-                {btn.name}
-              </button>
-            ))}
-          </div>
+        <main className="py-5 mt-4">
+          <div className="container">
 
-          <div className="row g-5">
-            {filteredRooms.map((room) => (
-              <div key={room.id} className="col-lg-4 col-md-6">
-                <div className="room-card-premium shadow-lg border-0 h-100 position-relative">
-                  
-                  <div style={{
-                    position: "absolute",
-                    top: "20px",
-                    left: "20px",
-                    backgroundColor: "rgba(255,255,255,0.9)",
-                    padding: "5px 15px",
-                    zIndex: 2,
-                    fontSize: "14px",
-                    fontWeight: "bold",
-                    color: "#c5a059",
-                    boxShadow: "0 5px 15px rgba(0,0,0,0.1)"
-                  }}>
-                    ₹{room.price} <small className="text-muted" style={{fontSize: "10px"}}>/ NIGHT</small>
-                  </div>
+            <div className="text-center mb-5">
+              <h6 className="text-uppercase mb-2" style={{ color: "#c5a059", letterSpacing: "4px", fontSize: "13px" }}>
+                Our Accommodation
+              </h6>
+              <h2 className="display-4 fw-bold" style={{ fontFamily: "'Playfair Display', serif", color: "#1a1a1a" }}>
+                Luxury <span style={{ color: "#c5a059", fontStyle: "italic" }}>Living</span>
+              </h2>
+              <div style={{ width: "60px", height: "2px", backgroundColor: "#c5a059", margin: "20px auto" }}></div>
+            </div>
 
-                  <div className="overflow-hidden position-relative" style={{ height: "350px" }}>
-                    <img 
-                      src={room.image} 
-                      alt={room.name} 
-                      className="w-100 h-100 room-img" 
-                      style={{ objectFit: "cover", transition: "0.8s" }}
-                    />
-                  </div>
+            <div className="d-flex flex-wrap gap-3 justify-content-center mb-5">
+              {filterButtons.map((btn, index) => (
+                <button
+                  key={index}
+                  onClick={() => setSelectedFilter(btn.value)}
+                  className="btn"
+                  style={{
+                    fontSize: '12px',
+                    letterSpacing: '2px',
+                    textTransform: 'uppercase',
+                    borderRadius: "0",
+                    padding: "10px 25px",
+                    borderBottom: selectedFilter === btn.value ? "2px solid #c5a059" : "2px solid transparent",
+                    color: selectedFilter === btn.value ? "#c5a059" : "#888",
+                    backgroundColor: "transparent",
+                    fontWeight: "600",
+                    transition: "0.3s"
+                  }}
+                >
+                  {btn.name}
+                </button>
+              ))}
+            </div>
 
-                  <div className="p-4 text-center bg-white">
-                    <h4 className="fw-bold mb-2" style={{ fontFamily: "serif", letterSpacing: "1px" }}>{room.name}</h4>
-                    <p className="text-muted small mb-4" style={{ letterSpacing: "1px" }}>{room.features}</p>
-                    <a 
-                      href={`https://wa.me/918130810918?text=${encodeURIComponent(`Dear Reservations Team,\n\nI am interested in booking the *${room.name}* (${room.features}).\n\n*Price:* ₹${room.price}/night\n\nPlease let me know the availability and the next steps to confirm my booking.\n\nThank you!`)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-book-now text-uppercase text-decoration-none d-inline-block"
-                    >
-                      Book Now
-                    </a>
+            <div className="row g-5">
+              {filteredRooms.map((room) => (
+                <div key={room.id} className="col-lg-4 col-md-6">
+                  <div className="room-card-premium shadow-lg border-0 h-100 position-relative">
+
+                    <div style={{
+                      position: "absolute",
+                      top: "20px",
+                      left: "20px",
+                      backgroundColor: "rgba(255,255,255,0.9)",
+                      padding: "5px 15px",
+                      zIndex: 2,
+                      fontSize: "14px",
+                      fontWeight: "bold",
+                      color: "#c5a059",
+                      boxShadow: "0 5px 15px rgba(0,0,0,0.1)"
+                    }}>
+                      ₹{room.price} <small className="text-muted" style={{ fontSize: "10px" }}>/ NIGHT</small>
+                    </div>
+
+                    <div className="overflow-hidden position-relative" style={{ height: "350px" }}>
+                      <img
+                        src={room.image}
+                        alt={room.name}
+                        className="w-100 h-100 room-img"
+                        loading="lazy"
+                        style={{ objectFit: "cover", transition: "0.8s" }} />
+                    </div>
+
+                    <div className="p-4 text-center bg-white">
+                      <h4 className="fw-bold mb-2" style={{ fontFamily: "serif", letterSpacing: "1px" }}>{room.name}</h4>
+                      <p className="text-muted small mb-4" style={{ letterSpacing: "1px" }}>{room.features}</p>
+
+                      <Link
+                        to={`/rooms/${room.id}`}
+                        className="btn btn-dark w-100 mb-2"
+                        style={{ borderRadius: "0", fontWeight: "500", letterSpacing: "1px" }}
+                      >
+                        VIEW DETAILS
+                      </Link>
+
+                      <a
+                        href={`https://wa.me/918130810918?text=${encodeURIComponent(`Dear Reservations Team,\n\nI am interested in booking the *${room.name}* (${room.features}).\n\n*Price:* ₹${room.price}/night\n\nPlease let me know the availability and the next steps to confirm my booking.\n\nThank you!`)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn-book-now text-uppercase text-decoration-none w-100 d-inline-block"
+                      >
+                        Book Now
+                      </a>
+                    </div>
                   </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </main>
 
-      <Footer />
+        <Footer />
 
-      <style>{`
+        <style>{`
         .room-card-premium {
           transition: all 0.4s ease;
           background: #fff;
@@ -213,7 +235,7 @@ const Rooms = () => {
         }
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
       `}</style>
-    </div>
+      </div></>
   );
 };
 

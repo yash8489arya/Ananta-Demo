@@ -15,24 +15,23 @@ const Navbar = () => {
 
   return (
     <>
+    <header>
       <nav className="navbar navbar-expand-lg navbar-light bg-white shadow-sm px-4 px-lg-5 py-3">
         <Link className="navbar-brand fw-bold d-flex align-items-center" style={{ letterSpacing: "2px" }} to="/">
-          <img 
-            src="https://cdn-icons-png.flaticon.com/512/235/235889.png"
-            alt="hotel logo"
-            style={{width:"35px", marginRight:"10px"}}
-          />
+          <img src="/logo192.png" alt="AnantaInn Logo" style={{ width: '40px' }} />
+
+
           <div>
             <div className="text-muted" style={{ fontSize: '14px' }}>HOTEL ANANTA INN</div>
           </div>
         </Link>
-        
+
         <button className="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
           <span className="navbar-toggler-icon"></span>
         </button>
 
         <div className="collapse navbar-collapse" id="navbarNav">
-         
+
           <ul className="navbar-nav mx-auto text-center mt-3 mt-lg-0">
             <li className="nav-item py-2 py-lg-0 px-lg-2">
               <Link className={`nav-link ${isActive("/") ? "active-link" : "text-muted"}`} to="/">HOME</Link>
@@ -49,26 +48,26 @@ const Navbar = () => {
             <li className="nav-item py-2 py-lg-0 px-lg-2">
               <Link className={`nav-link ${isActive("/contact") ? "active-link" : "text-muted"}`} to="/contact">CONTACT</Link>
             </li>
-            
-          
+
+
             <li className="nav-item d-lg-none mt-4">
-                 <a 
-                    href={`https://wa.me/918130810918?text=${whatsappMsg}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mobile-book-btn"
-                  >
-                    BOOK NOW
-                  </a>
+              <a
+                href={`https://wa.me/918130810918?text=${whatsappMsg}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mobile-book-btn"
+              >
+                BOOK NOW
+              </a>
             </li>
           </ul>
         </div>
 
-        
+
         <Link to="/rooms" className="btn px-4 custom-btn d-none d-lg-inline-flex ms-auto">
           Book Now
         </Link>
-      </nav>
+      </nav></header>
 
       <style>{`
         /* Active Link Color (Teal from your image) */

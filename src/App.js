@@ -1,29 +1,37 @@
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import "./App.css";
-import React from "react";
+import React, { Suspense, lazy } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from "./Pages/Home";
-import About from "./Pages/About";
-import Rooms from "./Pages/Rooms";
-import GallerySection from "./Pages/GallerySection";
-import Contact from "./Pages/Contact";
+// Standard import for components that show immediately
+import Navbar from "./Components/Navbar"; 
+import Footer from "./Components/Footer";
 
+// Lazy Loaded Pages
+const Home = lazy(() => import("./Pages/Home"));
+const About = lazy(() => import("./Pages/About"));
+const Rooms = lazy(() => import("./Pages/Rooms"));
+const GallerySection = lazy(() => import("./Pages/GallerySection"));
+const Contact = lazy(() => import("./Pages/Contact"));
+const RoomDetails = lazy(() => import("./Pages/RoomDetails"));
 
 function App() {
   return (
     <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/home" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/rooms" element={<Rooms />} />
-        <Route path="/gallery" element={<GallerySection />} />
-        <Route path = "/contact" element={<Contact />} />
-      </Routes>
-    
-      
+      <Suspense fallback={<div style={{ textAlign: "center", padding: "100px", color: "#c5a059" }}><h2>Loading Ananta Inn...</h2></div>}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/home" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/rooms" element={<Rooms />} />
+          <Route path="/rooms/:id" element={<RoomDetails />} />
+          <Route path="/gallery" element={<GallerySection />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+      </Suspense>
+
+
       <style>{`
         html{
           scroll-behavior:smooth;
