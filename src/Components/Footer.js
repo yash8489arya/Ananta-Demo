@@ -28,7 +28,7 @@ const Footer = () => {
 
           
           <div className="col-md-4 text-center text-md-end mt-4 mt-md-0">
-            <div style={{ display: "flex", justifyContent: "center", gap: "20px", justifyContent: "md-end" }}>
+            <div style={{ display: "flex", justifyContent: "center", gap: "20px" }}>
               <a href="https://facebook.com" target="_blank" aria-label="Facebook" rel="noreferrer" style={{ textDecoration: "none" }}>
                 <i className="ri-facebook-fill" style={iconStyle}></i>
               </a>

@@ -39,15 +39,7 @@ const Places = () => {
     return () => clearInterval(interval); 
   }, [places.length]);
 
-  const scrollNext = () => {
-    if (currentIndex < places.length - 3) setCurrentIndex(prev => prev + 1);
-    else setCurrentIndex(0); // Optional: Loop next manually too
-  };
 
-  const scrollPrev = () => {
-    if (currentIndex > 0) setCurrentIndex(prev => prev - 1);
-    else setCurrentIndex(places.length - 3); // Optional: Loop back manually too
-  };
 
   return (
     <>

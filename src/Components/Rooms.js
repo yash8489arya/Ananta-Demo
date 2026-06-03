@@ -4,7 +4,7 @@ import rooms2 from "../Images/delux-room3.jpg.png"
 import rooms3 from "../Images/delux-room4.jpg.png"
 import rooms4 from "../Images/non-deluxroom.jpg.png"
 import rooms5 from "../Images/non-deluxroom2.jpg.png"
-import rooms6 from "../Images/non-deluxroom3.jpg.png"
+
 import Tripplebed1 from "../Images/tripplebed.jpg.png"
 
 import React, { useState } from "react";

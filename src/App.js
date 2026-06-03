@@ -5,8 +5,6 @@ import React, { Suspense, lazy } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 // Standard import for components that show immediately
-import Navbar from "./Components/Navbar"; 
-import Footer from "./Components/Footer";
 
 // Lazy Loaded Pages
 const Home = lazy(() => import("./Pages/Home"));
